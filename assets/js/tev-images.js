@@ -164,4 +164,6 @@
   document.querySelectorAll('.at-service-card-icon svg').forEach((svg, i) => {
     svg.outerHTML = '<span class="tev-service-icon tev-service-icon-' + ((i % 4) + 1) + '" aria-hidden="true">' + (i + 1).toString().padStart(2, '0') + '</span>';
   });
+
+  document.documentElement.classList.remove('tev-loading');
 })();
